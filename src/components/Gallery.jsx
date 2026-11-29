@@ -14,7 +14,7 @@ export function Gallery() {
       <div className="grid grid-cols-2 gap-3 md:grid-cols-6 md:gap-4">{photos.map(([image, alt, label], index) => <figure key={image} className={`${index === 0 ? 'col-span-2 md:col-span-3 md:row-span-2' : index === 4 ? 'col-span-2 md:col-span-2' : 'col-span-1 md:col-span-1'}`}>
         <img src={`https://images.unsplash.com/${image}?auto=format&fit=crop&w=1100&q=82`} alt={alt} loading="lazy" className={`w-full object-cover ${index === 0 ? 'aspect-[4/3] md:h-[400px]' : 'aspect-[4/3]'}`}/><figcaption className="mt-2 text-xs font-medium text-[#566158]">{label}</figcaption>
       </figure>)}</div>
-      <p className="mt-5 text-xs text-[#6F786F]">Photography shown is illustrative. Replace with Maison & Mist project images as work is completed.</p>
+      <p className="mt-5 text-xs text-[#6F786F]">A selection of cleaning work in homes and workplaces.</p>
     </div>
   </section>
 }

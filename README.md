@@ -1,4 +1,4 @@
-﻿# MM Cleaning Co.
+# MM Cleaning
 
 A responsive cleaning company website built with React, React Router, Vite, Tailwind CSS v4, and Lucide React.
 

@@ -48,7 +48,7 @@ export function QuoteForm() {
         <div className="grid gap-x-5 gap-y-5 sm:grid-cols-2">
           <label className={labelClass}>Full name *<input className={fieldClass} name="name" autoComplete="name" placeholder="Your name" required/></label>
           <label className={labelClass}>Phone number *<input className={fieldClass} type="tel" name="phone" autoComplete="tel" placeholder="Your phone number" required/></label>
-          <label className={labelClass}>Email address *<input className={fieldClass} type="email" name="email" autoComplete="email" placeholder="you@example.com" required/></label>
+          <label className={labelClass}>Email address *<input className={fieldClass} type="email" name="email" autoComplete="email" placeholder="you@gmail.com" required/></label>
           <label className={labelClass}>Postcode *<input className={fieldClass} name="postcode" autoComplete="postal-code" placeholder="e.g. SW1A 1AA" required/></label>
           <label className={labelClass}>Property type *<select className={fieldClass} name="property" defaultValue="" required><option value="" disabled>Select a property type</option><option>Flat or apartment</option><option>House</option><option>Office or workplace</option><option>Other</option></select></label>
           <label className={labelClass}>Cleaning service *<select className={fieldClass} name="service" defaultValue="" required><option value="" disabled>Select a service</option><option>Regular home cleaning</option><option>Deep cleaning</option><option>End of tenancy cleaning</option><option>Office cleaning</option><option>Other / not sure</option></select></label>

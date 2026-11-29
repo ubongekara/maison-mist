@@ -8,7 +8,7 @@ export default function About() {
       <img src={livingRoomBeforeAfter} alt="Living room shown before and after cleaning" loading="lazy" />
       <div>
         <Intro
-          eyebrow="About MM Cleaning Co."
+          eyebrow="About MM Cleaning"
           title="Care you can feel in every room"
           text="We bring reliable, thoughtful cleaning to homes and workplaces across London."
         />

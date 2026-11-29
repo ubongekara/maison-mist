@@ -9,7 +9,7 @@ export function Navbar() {
     <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 antialiased md:px-10" aria-label="Main navigation">
       <a href="#home" className="group flex items-center gap-3" onClick={() => setOpen(false)}>
         <span className="grid h-10 w-10 place-items-center rounded-xl bg-[#22C55E] font-[family-name:DM_Sans] text-lg font-semibold text-white">M</span>
-        <span className="leading-tight"><span className="block text-[14px] font-extrabold tracking-[.1em] text-[#1D3828]">MAISON <span className="text-[#22C55E]">&</span> MIST</span><span className="mt-1 block text-[9px] font-semibold tracking-[.16em] text-[#52665A]">CLEANING CO.</span></span>
+        <span className="leading-tight"><span className="block text-[14px] font-extrabold tracking-[.1em] text-[#1D3828]">MM CLEANING</span></span>
       </a>
       <div className="hidden items-center gap-8 lg:flex">{links.map(([label, id]) => <a key={id} href={`#${id}`} className="text-sm font-semibold text-[#26352B] transition-colors duration-200 hover:text-[#22C55E]">{label}</a>)}</div>
       <a href="#quote" className="hidden items-center rounded-md border-2 border-[#22C55E] bg-[#22C55E] px-6 py-3 text-sm font-bold text-white transition-colors duration-200 hover:bg-[#315B43] sm:inline-flex">Get a Quote <ArrowUpRight size={15} className="ml-2"/></a>

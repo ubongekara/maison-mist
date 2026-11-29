@@ -39,7 +39,7 @@ export default function Quote() {
             type="email"
             required
             autoComplete="email"
-            placeholder="you@example.com"
+            placeholder="you@gmail.com"
           />
         </label>
         <label>
@@ -74,8 +74,7 @@ export default function Quote() {
           Send enquiry <ArrowRight size={16} />
         </button>
         <p>
-          Submitting opens WhatsApp with your enquiry. This demo form does not
-          store your information.
+          Your enquiry opens in WhatsApp so you can review and send it.
         </p>
       </form>
     </section>

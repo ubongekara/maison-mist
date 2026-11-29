@@ -18,7 +18,7 @@ export function BeforeAfter() {
           <figcaption className="mt-3 text-sm font-medium text-[#26352B]">Clear surfaces and a fresh start</figcaption>
         </figure>
       </div>
-      <p className="mt-4 text-xs text-[#6F786F]">Illustrative photographs. We’ll replace these with genuine project photos when available.</p>
+      <p className="mt-4 text-xs text-[#6F786F]">A look at the difference a careful clean can make.</p>
     </div>
   </section>
 }

@@ -65,11 +65,11 @@ export function Header() {
         <Link
           className="brand !mr-auto flex shrink-0 items-center gap-2 !text-[14px] !tracking-[-.04em] text-[#183c2b] sm:!text-[17px]"
           to="/"
-          aria-label="MM Cleaning Co. home"
+          aria-label="MM Cleaning home"
         >
           <img className="h-9 w-10 shrink-0 object-contain sm:h-10 sm:w-12" src={mmLogo} alt="" />
           <span className="!text-[#183c2b]">
-            MM CLEANING<small>Cleaning Co.</small>
+            MM CLEANING
           </span>
         </Link>
         <nav
@@ -132,11 +132,11 @@ export function Footer() {
           <Link
             className="brand flex items-center gap-2.5 !tracking-[-.035em] text-white"
             to="/"
-            aria-label="MM Cleaning Co. home"
+            aria-label="MM Cleaning home"
           >
             <img className="h-10 w-12 shrink-0 object-contain" src={mmLogo} alt="" />
             <span className="!text-white">
-              MM CLEANING<small>Cleaning Co.</small>
+              MM CLEANING
             </span>
           </Link>
           <p className="mt-5 max-w-sm text-sm leading-7 text-[#c4ded8]">
@@ -176,21 +176,18 @@ export function Footer() {
             </a>
             <a
               className="flex items-center gap-2 hover:text-white"
-              href="mailto:hello@maisonandmist.example"
+              href="mailto:maisonmistcleaning@gmail.com"
             >
-              <Mail size={16} /> hello@maisonandmist.example
+              <Mail size={16} /> maisonmistcleaning@gmail.com
             </a>
             <span className="flex items-center gap-2">
               <MapPin size={16} /> London &amp; nearby areas
             </span>
           </div>
-          <small className="mt-3 block text-xs text-[#b8d5cf]">
-            Demo contact details
-          </small>
         </div>
       </div>
       <div className="footer-bottom mx-auto mt-10 flex max-w-7xl flex-col gap-2 border-t border-white/15 pt-5 text-xs text-[#b8d5cf] sm:flex-row sm:items-center sm:justify-between">
-        <span>© {new Date().getFullYear()} MM Cleaning Co.</span>
+        <span>© {new Date().getFullYear()} MM Cleaning</span>
         <span>Thoughtful cleaning, made simple.</span>
       </div>
     </footer>
@@ -300,7 +297,7 @@ export function BeforeAfter() {
         <div className="before-after-grid mx-auto max-w-2xl">
           <img className="h-auto w-full rounded-xl object-contain" src={bathroomBeforeAfter} alt="One bathroom shown before cleaning on the left and after cleaning on the right" loading="lazy" />
         </div>
-        <p className="demo-caption mt-4 text-xs text-[#6f786f]">
+        <p className="mt-4 text-xs text-[#6f786f]">
           The same bathroom before and after cleaning.
         </p>
       </div>
